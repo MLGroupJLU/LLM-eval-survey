@@ -398,6 +398,7 @@ The paper lists several popular benchmarks. For better summarization, these benc
 | Scorio [[paper](https://arxiv.org/abs/2510.04265)] [[GitHub](https://github.com/mohsenhariri/scorio)] | Repeated-trial performance estimation | General language task | Bayes@N posterior mean and uncertainty; weighted categorical rubrics |
 | SciΠvot [[paper](https://arxiv.org/abs/2610.21082)] [[GitHub](https://github.com/AutoResearch-Factory/SciPIvot)] [[Huggingface](https://huggingface.co/datasets/sun1245/SciPIvot)] | Research judgment of AI scientist agents | Specific downstream task | Accuracy on 248 real expert corrections from 26 research projects |
 | ESGenius [[paper](https://arxiv.org/abs/2506.01646)] [[GitHub](https://github.com/ANGEL-NTU/ESGenius)] [[Huggingface](https://huggingface.co/datasets/cy0307/ESGenius)] | ESG and sustainability knowledge QA | Specific downstream task | Zero-shot and RAG accuracy on 1,136 expert-validated MCQs across 50 LLMs |
+| Procurement Bench [[Link](https://procurementlab.org/en/procurement-benchmark/)] [[GitHub](https://github.com/procurementlab/procurement-bench)] [[Huggingface](https://huggingface.co/datasets/ProcurementLab/procurement-bench-v1)] | Long buyer tasks in procurement: contract management, negotiation and tenders | Specific downstream task | Share of tasks fully right (every criterion of an answer key frozen before the runs is met), graded by an AI judge with human review; cost and time per task |
 
 
 
