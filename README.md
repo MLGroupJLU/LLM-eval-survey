@@ -200,6 +200,8 @@ Related projects:
 8. On Robustness of Prompt-based Semantic Parsing with Large Pre-trained Language Model: An Empirical Study on Codex. _Terry Yue Zhuo et al._ arXiv 2023. [[paper](https://arxiv.org/abs/2301.12868)]
 9. Adversarial Math Word Problem Generation. _Roy Xie et al._ EMNLP 2024 (Findings). [[paper](https://aclanthology.org/2024.findings-emnlp.292/)]
 10. Jailbreaking LLMs' Safeguard with Universal Magic Words for Text Embedding Models. _Haoyu Liang et al._ arXiv 2025. [[paper](https://arxiv.org/abs/2501.18280)]
+11. Instruction Capacity: Behavior and Degradation of Language Models under Controlled Load. _Hennadii Kutomanov._ arXiv 2026. [[paper](https://arxiv.org/abs/2610.36095)]
+12. Degradation of Language Models under Controlled Load: Synchronization, Rule Execution and Misfires on the Background. _Hennadii Kutomanov._ arXiv 2026. [[paper](https://arxiv.org/abs/2611.27404)]
   
 #### Ethics and bias
 1. Assessing Cross-Cultural Alignment between ChatGPT and Human Societies: An Empirical Study. _Yong Cao et al._ C3NLP@EACL 2023. [[paper](https://arxiv.org/abs/2303.17466)]
