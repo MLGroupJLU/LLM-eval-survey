@@ -128,6 +128,7 @@ Related projects:
 19. Unifying Large Language Models and Knowledge Graphs: A Roadmap. _Shirui Pan et al._ arXiv 2023. [[paper](https://arxiv.org/abs/2306.08302)]
 20. Assessing and Enhancing the Robustness of Large Language Models with Task Structure Variations for Logical Reasoning. _Qiming Bao et al._ ICONIP 2024. [[paper](https://arxiv.org/abs/2310.09430)]
 21. Multi-Step Deductive Reasoning Over Natural Language: An Empirical Study on Out-of-Distribution Generalisation. _Qiming Bao et al._ NeSy 2022. [[paper](https://ceur-ws.org/Vol-3212/paper15.pdf)]
+22. Cross-Task Dissociation in Frontier Vision-Language Model Theory of Mind. _Kejia Zhang et al._ EMNLP 2026 (Findings). [[paper](https://arxiv.org/abs/2608.00261)]
    
 #### Natural language generation
 
