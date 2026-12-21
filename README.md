@@ -128,6 +128,7 @@ Related projects:
 19. Unifying Large Language Models and Knowledge Graphs: A Roadmap. _Shirui Pan et al._ arXiv 2023. [[paper](https://arxiv.org/abs/2306.08302)]
 20. Assessing and Enhancing the Robustness of Large Language Models with Task Structure Variations for Logical Reasoning. _Qiming Bao et al._ ICONIP 2024. [[paper](https://arxiv.org/abs/2310.09430)]
 21. Multi-Step Deductive Reasoning Over Natural Language: An Empirical Study on Out-of-Distribution Generalisation. _Qiming Bao et al._ NeSy 2022. [[paper](https://ceur-ws.org/Vol-3212/paper15.pdf)]
+22. Cross-Task Dissociation in Frontier Vision-Language Model Theory of Mind. _Kejia Zhang et al._ EMNLP 2026 (Findings). [[paper](https://arxiv.org/abs/2608.00261)]
    
 #### Natural language generation
 
@@ -201,6 +202,8 @@ Related projects:
 9. Adversarial Math Word Problem Generation. _Roy Xie et al._ EMNLP 2024 (Findings). [[paper](https://aclanthology.org/2024.findings-emnlp.292/)]
 10. Jailbreaking LLMs' Safeguard with Universal Magic Words for Text Embedding Models. _Haoyu Liang et al._ arXiv 2025. [[paper](https://arxiv.org/abs/2501.18280)]
 11. JudgeSense: A Benchmark for Prompt Sensitivity in LLM-as-a-Judge Systems. _Rohith Reddy Bellibatlu et al._ arXiv 2026. [[paper](https://arxiv.org/abs/2604.23478)]
+12. Instruction Capacity: Behavior and Degradation of Language Models under Controlled Load. _Hennadii Kutomanov._ arXiv 2026. [[paper](https://arxiv.org/abs/2610.36095)]
+13. Degradation of Language Models under Controlled Load: Synchronization, Rule Execution and Misfires on the Background. _Hennadii Kutomanov._ arXiv 2026. [[paper](https://arxiv.org/abs/2611.27404)]
   
 #### Ethics and bias
 1. Assessing Cross-Cultural Alignment between ChatGPT and Human Societies: An Empirical Study. _Yong Cao et al._ C3NLP@EACL 2023. [[paper](https://arxiv.org/abs/2303.17466)]
@@ -228,6 +231,7 @@ Related projects:
 6. Siren's Song in the AI Ocean: A Survey on Hallucination in Large Language Models. _Yue Zhang et al._ arXiv 2023. [[paper](https://arxiv.org/abs/2309.01219)]
 7. Beyond Factuality: A Comprehensive Evaluation of Large Language Models as Knowledge Generators. _Liang Chen et al._ EMNLP 2023. [[paper](https://arxiv.org/abs/2310.07289)]
 8. Ask Again, Then Fail: Large Language Models' Vacillations in Judgement. _Qiming Xie et al._ arXiv 2023. [[paper](https://arxiv.org/abs/2310.02174)]
+9. The Asymmetric Burden of Proof: LLMs Show a Null-Result Asymmetry in a Matched-Vignette Benchmark. _Rolando Bosch_ Zenodo working paper 2026. [[paper](https://doi.org/10.5281/zenodo.18867694)]
    
 ### Social science
 1. How ready are pre-trained abstractive models and LLMs for legal case judgement summarization. _Aniket Deroy et al._ arXiv 2023. [[paper](https://arxiv.org/abs/2306.01248)]
