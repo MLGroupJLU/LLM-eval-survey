@@ -129,6 +129,7 @@ Related projects:
 20. Assessing and Enhancing the Robustness of Large Language Models with Task Structure Variations for Logical Reasoning. _Qiming Bao et al._ ICONIP 2024. [[paper](https://arxiv.org/abs/2310.09430)]
 21. Multi-Step Deductive Reasoning Over Natural Language: An Empirical Study on Out-of-Distribution Generalisation. _Qiming Bao et al._ NeSy 2022. [[paper](https://ceur-ws.org/Vol-3212/paper15.pdf)]
 22. Cross-Task Dissociation in Frontier Vision-Language Model Theory of Mind. _Kejia Zhang et al._ EMNLP 2026 (Findings). [[paper](https://arxiv.org/abs/2608.00261)]
+23. SocialMaze: A Benchmark for Evaluating and Enhancing Social Reasoning in Large Language Models in Complex Social Environments. _Zixiang Xu et al._ EMNLP 2026 (Findings). [[paper](https://aclanthology.org/2026.findings-emnlp.1213/)] [[GitHub](https://github.com/xzx34/SocialMaze)] [[dataset](https://huggingface.co/datasets/xzx34/SocialMaze)]
    
 #### Natural language generation
 
@@ -177,6 +178,7 @@ Related projects:
 6. M3Exam: A Multilingual, Multimodal, Multilevel Benchmark for Examining Large Language Models. _Wenxuan Zhang et al._ arXiv 2023. [[paper](https://arxiv.org/abs/2306.05179)]
 7. Measuring Massive Multitask Chinese Understanding. _Hui Zeng et al._ arXiv 2023. [[paper](https://arxiv.org/abs/2304.12986)]
 6. CMMLU: Measuring massive multitask language understanding in Chinese. _Haonan Li et al._ arXiv 2023. [[paper](https://arxiv.org/abs/2306.09212)]
+9. Cross-Lingual Pitfalls: Automatic Probing Cross-Lingual Weakness of Multilingual Large Language Models. _Zixiang Xu et al._ ACL 2025. [[paper](https://aclanthology.org/2025.acl-long.404/)] [[GitHub](https://github.com/xzx34/Cross-Lingual-Pitfalls)] [[dataset](https://huggingface.co/datasets/xzx34/cross-lingual-pitfalls)]
   
 #### Factuality
 1. TrueTeacher: Learning Factual Consistency Evaluation with Large Language Models. _Zorik Gekhman et al._ arXiv 2023. [[paper](https://arxiv.org/abs/2305.11171)]
